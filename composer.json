@@ -1,0 +1,10 @@
+{
+  "name": "travelnews/site",
+  "description": "Travel News CMS in vanilla PHP+MySQL",
+  "require": {},
+  "autoload": {
+    "psr-4": {
+      "App\\\\": "app/"
+    }
+  }
+}
